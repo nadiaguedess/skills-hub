@@ -1,0 +1,46 @@
+# Segredos (nunca versionar)
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+secrets.*
+credentials.json
+client_secret*.json
+token.json
+*.token
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs e agentes (configuração local)
+.vscode/
+.idea/
+.cursor/
+.claude/settings.local.json
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Mídia pesada
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.psd
+*.zip
+*.rar
+*.7z
