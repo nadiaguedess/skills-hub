@@ -1,4 +1,8 @@
+![skills-hub](assets/banner.png)
+
 # skills-hub
+
+![28 skills](https://img.shields.io/badge/skills-28-2ea44f) ![Claude Code & Cursor](https://img.shields.io/badge/Claude%20Code%20%26%20Cursor-compat%C3%ADvel-5b5bd6) ![PT-BR](https://img.shields.io/badge/idioma-PT--BR-0f766e) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 
 Skills prontas para o **Claude Code** e o **Cursor**, em português, organizadas por categoria.
 
@@ -189,8 +193,20 @@ Regras da casa: texto autoral (nada copiado de curso pago, livro ou material fec
 
 ---
 
+## Testou? Conta pra gente
+
+- ⭐ **Deixe uma Star** se as skills te ajudaram. Isso ajuda mais gente a achar o repositório.
+- 💡 **Sugira uma skill nova** abrindo uma [Issue de sugestão](https://github.com/nadiaguedess/skills-hub/issues/new?template=sugerir-skill.md). Vale para qualquer categoria, inclusive as que ainda estão vazias: `automacao/`, `design/` e `dev/`.
+- 🎬 **Mostre o que você fez** abrindo uma [Issue de exemplo](https://github.com/nadiaguedess/skills-hub/issues/new?template=compartilhar-exemplo.md) com o link do seu vídeo e as skills que usou. Os melhores entram na seção de exemplos.
+
+---
+
 ## Licença e créditos
 
 [MIT](LICENSE). Use, adapte e redistribua.
 
 Inspiração: estudos sobre formatos virais de vídeo curto, entre eles o curso FCC de Hanah Franklin. Este repositório é independente, não é material oficial nem afiliado ao curso, e não reproduz conteúdo dele.
+
+---
+
+<sub>Feito por Nádia · [X](https://x.com/nadiagueds) · [Instagram](https://www.instagram.com/nadiaguedess/)</sub>

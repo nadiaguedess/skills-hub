@@ -74,9 +74,9 @@ Total de extras: 34. Nenhuma entrou. Decisão sobre as `video-editar-*` fica par
 
 ```
 $ python scripts/validar-sanitizacao.py
-Arquivos de texto varridos: 38
+Arquivos de texto varridos: 40
 SKILL.md conferidos: 28
-Links relativos do README conferidos: 47
+Links relativos do README conferidos: 48
 
 PASSOU: nenhuma ocorrência encontrada.
 ```
